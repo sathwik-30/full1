@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\FSAD\warehouseop\src\main\java\com\demo\dao\MainApp.java"/>
 			<item value="C:\FSAD\Hibernatedemo\src\main\java\com\klu\entity\Student.java"/>
 			<item value="C:\FSAD\Hospital"/>
 			<item value="C:\FSAD\doctorappointment"/>
@@ -55,28 +56,14 @@
 	</section>
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
-			<item value="com.mineops"/>
-			<item value="com.klu"/>
-			<item value="com.appointment"/>
-			<item value="com.hibernetdemo"/>
-			<item value="com.hdemo"/>
-			<item value="com.mysql"/>
+			<item value="com.klu.springrepo"/>
+			<item value="com.company"/>
 		</list>
 		<list key="name">
 		</list>
 		<list key="artifactId">
-			<item value="mineops"/>
-			<item value="HospitalManagement"/>
-			<item value="Hospital"/>
-			<item value="doctorappointment"/>
-			<item value="HibernetMysqlCrud"/>
-			<item value="Hibernetmysql"/>
-			<item value="hbd"/>
-			<item value="HibernetMySql"/>
-			<item value="courses"/>
-			<item value="ab"/>
-			<item value="mysql-connector-j"/>
-			<item value="demo"/>
+			<item value="springfirstapp"/>
+			<item value="ProcurePulse"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -110,6 +97,7 @@
 	</section>
 	<section name="MavenProjectImportWizardPage">
 		<list key="rootDirectory">
+			<item value="C:\FSAD\ProcurePulse"/>
 			<item value="C:\FSAD\warehouseop"/>
 			<item value="C:\FSAD\miningoplogbook"/>
 			<item value="C:\FSAD\minelogbook"/>
